@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CHRA Sabah shares information about Chemical Health Risk Assessment, workplace chemical safety and occupational health enquiries in Sabah, Malaysia.">
+  <meta name="theme-color" content="#123b42">
+  <title>CHRA Sabah | Workplace Chemical Health & Safety</title>
+  <style>
+    :root {
+      --green: #123b42;
+      --green-2: #1e5b60;
+      --mint: #e9f3ef;
+      --gold: #d6b875;
+      --ink: #1d2c2d;
+      --muted: #637274;
+      --paper: #fbfcfa;
+      --white: #fff;
+      --line: #dce6e1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink);
+      background: var(--paper); line-height: 1.6;
+    }
+    a { color: inherit; }
+    .topbar {
+      background: var(--green); color: #fff; padding: 14px 6%;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand { display: flex; gap: 12px; align-items: center; font-weight: 700; letter-spacing: .3px; }
+    .mark {
+      width: 36px; height: 36px; border: 1px solid var(--gold); border-radius: 10px;
+      display: grid; place-items: center; color: var(--gold); font-size: 17px;
+    }
+    nav { display: flex; gap: 24px; font-size: 14px; }
+    nav a { text-decoration: none; opacity: .9; }
+    nav a:hover { opacity: 1; color: var(--gold); }
+    .hero {
+      background: linear-gradient(125deg, var(--green), var(--green-2));
+      color: white; padding: 88px 6% 82px; position: relative; overflow: hidden;
+    }
+    .hero:after {
+      content: ""; position: absolute; right: -80px; top: -140px; width: 420px; height: 420px;
+      border: 1px solid rgba(214,184,117,.25); border-radius: 50%;
+      box-shadow: 0 0 0 55px rgba(214,184,117,.04), 0 0 0 110px rgba(214,184,117,.035);
+    }
+    .hero-inner { max-width: 1120px; margin: auto; position: relative; z-index: 1; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 2px; color: var(--gold); font-size: 12px; font-weight: 700; }
+    h1 { font-size: clamp(38px, 6vw, 66px); line-height: 1.08; margin: 16px 0 22px; max-width: 760px; }
+    .hero p { font-size: 18px; max-width: 650px; color: #e1eeea; margin-bottom: 30px; }
+    .btn {
+      display: inline-block; padding: 13px 21px; border-radius: 7px; font-weight: 700;
+      text-decoration: none; background: var(--gold); color: var(--green); border: 1px solid var(--gold);
+    }
+    .btn.secondary { background: transparent; color: white; border-color: rgba(255,255,255,.5); margin-left: 10px; }
+    section { padding: 68px 6%; }
+    .wrap { max-width: 1120px; margin: auto; }
+    .section-label { color: var(--green-2); font-size: 12px; text-transform: uppercase; letter-spacing: 1.7px; font-weight: 700; }
+    h2 { font-size: clamp(28px, 4vw, 40px); line-height: 1.2; margin: 10px 0 18px; color: var(--green); }
+    .intro { max-width: 720px; color: var(--muted); font-size: 17px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+    .card { background: white; border: 1px solid var(--line); border-radius: 12px; padding: 25px; box-shadow: 0 5px 18px rgba(18,59,66,.035); }
+    .card .num { color: var(--gold); font-size: 13px; font-weight: 700; }
+    h3 { color: var(--green); margin: 8px 0 10px; font-size: 19px; }
+    .card p { color: var(--muted); margin: 0; font-size: 15px; }
+    .soft { background: var(--mint); }
+    .two-col { display: grid; grid-template-columns: 1.1fr .9fr; gap: 45px; align-items: center; }
+    .checklist { list-style: none; padding: 0; margin: 24px 0 0; }
+    .checklist li { margin: 13px 0; padding-left: 28px; position: relative; }
+    .checklist li:before { content: "✓"; position: absolute; left: 0; color: var(--green-2); font-weight: 700; }
+    .note { background: white; border-left: 4px solid var(--gold); border-radius: 8px; padding: 24px; color: var(--muted); }
+    .note strong { color: var(--green); display: block; margin-bottom: 8px; }
+    .contact { background: var(--green); color: white; }
+    .contact h2 { color: white; }
+    .contact .intro { color: #d8e6e1; }
+    .contact-box { margin-top: 26px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 12px; padding: 25px; max-width: 650px; }
+    .contact-box p { margin-top: 0; color: #d8e6e1; }
+    .contact-box a { color: var(--gold); font-weight: 700; text-decoration: none; }
+    footer { padding: 26px 6%; background: #0d2e33; color: #b9cbc5; font-size: 12px; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; }
+    @media (max-width: 760px) {
+      .topbar { align-items: flex-start; flex-direction: column; }
+      nav { gap: 15px; flex-wrap: wrap; }
+      .hero { padding: 65px 6%; }
+      .cards, .two-col { grid-template-columns: 1fr; }
+      .btn.secondary { margin: 10px 0 0; }
+      section { padding: 52px 6%; }
+      footer .wrap { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">＋</span><span>CHRA SABAH</span></div>
+    <nav aria-label="Main navigation">
+      <a href="#about">About CHRA</a>
+      <a href="#workplaces">Who it helps</a>
+      <a href="#enquiries">Enquiries</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Chemical health risk awareness · Sabah, Malaysia</div>
+        <h1>Safer workplaces.<br>Better chemical health management.</h1>
+        <p>A clear starting point for employers and professionals seeking information about workplace chemical risks, Chemical Health Risk Assessment (CHRA) and occupational health.</p>
+        <a class="btn" href="#enquiries">Make an enquiry</a>
+        <a class="btn secondary" href="#about">Learn about CHRA</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-label">Understanding the risks</div>
+        <h2>What is CHRA?</h2>
+        <p class="intro">Chemical Health Risk Assessment (CHRA) is a systematic process to identify and evaluate health risks arising from exposure to chemicals hazardous to health at work, and to recommend suitable risk controls.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="num">01 / IDENTIFY</div>
+            <h3>Recognise chemical hazards</h3>
+            <p>Review workplace chemicals, safety data sheets (SDS), tasks and potential routes of exposure.</p>
+          </article>
+          <article class="card">
+            <div class="num">02 / ASSESS</div>
+            <h3>Understand exposure risk</h3>
+            <p>Consider how chemicals are used, who may be exposed, exposure conditions and existing controls.</p>
+          </article>
+          <article class="card">
+            <div class="num">03 / CONTROL</div>
+            <h3>Improve workplace protection</h3>
+            <p>Support appropriate control measures, follow-up actions and worker health protection.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="workplaces" class="soft">
+      <div class="wrap two-col">
+        <div>
+          <div class="section-label">Workplace chemical safety</div>
+          <h2>Who may need CHRA information?</h2>
+          <p class="intro">Workplaces that use, handle, store or generate chemicals may need to understand their chemical health risks and applicable occupational safety and health duties.</p>
+          <ul class="checklist">
+            <li>Manufacturing and industrial facilities</li>
+            <li>Workshops, maintenance and engineering operations</li>
+            <li>Laboratories and healthcare-related workplaces</li>
+            <li>Palm oil mills and processing facilities</li>
+            <li>Cleaning, painting, construction and chemical-handling activities</li>
+          </ul>
+        </div>
+        <div class="note">
+          <strong>Not sure where to start?</strong>
+          A useful first step is to review your chemical inventory, current Safety Data Sheets, work activities and existing control measures, then seek competent professional advice where needed.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-label">A practical first step</div>
+        <h2>Start with a workplace enquiry</h2>
+        <p class="intro">If you are an employer, safety professional or organisation in Sabah looking for general information about CHRA or chemical health risk management, you can get in touch by email.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="enquiries">
+      <div class="wrap">
+        <div class="section-label">Contact</div>
+        <h2>Have a question about CHRA?</h2>
+        <p class="intro">Send a brief note about your workplace, industry and the type of information or support you are looking for.</p>
+        <div class="contact-box">
+          <p>For enquiries and professional connections:</p>
+          <a href="mailto:jccontact154@gmail.com?subject=CHRA%20Sabah%20Enquiry">jccontact154@gmail.com</a>
+          <p style="margin:16px 0 0;font-size:12px;">Please do not send confidential workplace documents, personal medical information or sensitive employee data through an initial enquiry.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© CHRA Sabah · Workplace chemical health information</span>
+      <span>Independent information page. Not an official DOSH/JKKP or government website.</span>
+    </div>
+  </footer>
+</body>
+</html>
